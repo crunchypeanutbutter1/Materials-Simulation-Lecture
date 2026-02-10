@@ -8,7 +8,7 @@ I gave this guest lecture at the end of Haixuan Xu's (Haixuan Xu) class [MSE 613
 Therefore, I expect the reader to know about density functional theory and just introduce here the usage of [jupyter 
 notebooks](https://jupyter.org) as an option to interact and compare results from calculations.
 
-Plese note that I am using my pyTEMlib only to visualize crystal structures and to load fise . That package is not strictly necessary.
+Plese note that I am using my pyTEMlib only to visualize crystal structures and to load files. TThat package is not strictly necessary.
 
 Have Fun,
 
